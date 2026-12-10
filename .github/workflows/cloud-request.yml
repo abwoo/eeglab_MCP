@@ -34,7 +34,7 @@ jobs:
           release: R2024b
           products: Signal_Processing_Toolbox Statistics_and_Machine_Learning_Toolbox
       - name: Execute the reviewed tool over native MATLAB MCP
-        uses: matlab-actions/run-command@bfa857648f4895aa98a446fe41c85e0788421ed5 # v3.3.0
+        uses: matlab-actions/run-command@3a38b0a384acc7d5809d8ba153596caa17e91ae8 # v3.4.0
         with:
           command: addpath('matlab'); eegmcp_cloud_run(fullfile(getenv('RUNNER_TEMP'),'eeglab'),'request')
       - name: Upload the response and derivative files
